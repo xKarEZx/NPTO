@@ -7,6 +7,7 @@ class Wizytowka
     public string stanowisko;
     public string firma;
     public string email;
+    public string urmom;
     public int? telefon;
 
     public Wizytowka(string imie, string nazwisko, string stanowisko = "", string firma = "", string email = "", int? telefon = null)
